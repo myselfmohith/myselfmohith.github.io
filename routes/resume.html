@@ -220,6 +220,19 @@
   <section id="projects">
     <h3>Projects</h3>
     <div class="project-item">
+      <h4>Double-Entry Ledger Service</h4>
+      <ul>
+        <li>Built a money ledger service in Java and Spring Boot (a Java framework for backend APIs) that records every
+          transfer as matching debit and credit entries.</li>
+        <li>Prevented double spending and duplicate payments using PostgreSQL row locks and idempotency keys, so retried
+          or simultaneous requests post only once.</li>
+        <li>Published each completed transfer to Kafka (a messaging system for sharing events between services) using
+          the transactional outbox pattern.</li>
+        <li class="tech"><strong>Tech:</strong> Java, Spring Boot, PostgreSQL, Kafka, Flyway</li>
+      </ul>
+    </div>
+
+    <!-- <div class="project-item">
       <h4>Distributed Job Orchestrator</h4>
       <ul>
 
@@ -234,7 +247,7 @@
         <li class="tech"><strong>Tech:</strong> Java, Spring Boot, PostgreSQL, Redis</li>
 
       </ul>
-    </div>
+    </div> -->
     <!-- Enable this project when applying to full-stack or real-time application roles.
         <div class="project-item">
             <h4>RollCall Rooms (Real-time Attendance System)</h4>
