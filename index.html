@@ -49,15 +49,15 @@
     <section id="projects">
         <h2>Projects</h2>
         <div class="item-card">
-            <div class="item-card-name">Distributed Job Orchestrator</div>
-            <div class="item-card-desc">Task orchestration system handling ~1,000 QPS with at-least-once delivery. Uses
-                PostgreSQL SKIP LOCKED for contention-free worker claiming and Redis heartbeats for liveness +
-                auto-recovery.</div>
+            <div class="item-card-name">Double-Entry Ledger Service</div>
+            <div class="item-card-desc">A money ledger service that records every transfer as matching debit and credit
+                entries, guarantees each payment posts only once even under retries or simultaneous requests, and
+                reliably publishes completed transfers to downstream systems via Kafka.</div>
             <div class="tags">
-                <span class="tag-pill">Java</span>
+                <span class="tag-pill">Java - Spring Boot</span>
                 <span class="tag-pill">PostgreSQL</span>
                 <span class="tag-pill">Redis</span>
-                <span class="tag-pill">Distributed Systems</span>
+                <span class="tag-pill">Kafka</span>
             </div>
         </div>
         <div class="item-card">
