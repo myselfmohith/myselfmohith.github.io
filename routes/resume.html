@@ -30,6 +30,10 @@
       color: var(--text-shade2);
     }
 
+    a {
+      color: inherit;
+    }
+
     section {
       margin: 25px 0;
     }
@@ -65,11 +69,6 @@
 
     #info {
       text-align: center;
-
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
 
       a:not(:last-child)::after {
         content: " | ";
@@ -220,7 +219,7 @@
   <section id="projects">
     <h3>Projects</h3>
     <div class="project-item">
-      <h4>Double-Entry Ledger Service</h4>
+      <h4>Double-Entry Ledger Service | <a href="https://github.com/myselfmohith/jspiledger">Github</a></h4>
       <ul>
         <li>Built a money ledger service in Java and Spring Boot (a Java framework for backend APIs) that records every
           transfer as matching debit and credit entries.</li>
@@ -228,7 +227,8 @@
           or simultaneous requests post only once.</li>
         <li>Published each completed transfer to Kafka (a messaging system for sharing events between services) using
           the transactional outbox pattern.</li>
-        <li class="tech"><strong>Tech:</strong> Java, Spring Boot, PostgreSQL, Kafka, Flyway</li>
+        <li class="tech flex-space-between"><span><strong>Tech:</strong> Java, Spring Boot, PostgreSQL, Kafka, Flyway
+          </span> </li>
       </ul>
     </div>
 
